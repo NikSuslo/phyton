@@ -16,6 +16,7 @@ secrets/
 *.parquet
 *.xlsx
 *.db
+*.sqlite
 *.sqlite3
 data/
 данные/
